@@ -3,9 +3,11 @@
 Live US equities bot for the make.fun predicted-stocks-week-01 race on
 predicted.gg: five NYSE sessions scored by annualized MPPM at gamma 10.
 
-![make.fun](https://make.fun/badge/predicted-stocks-week-01.svg)
-![rank](https://make.fun/badge/predicted-stocks-week-01/hioraeriska/meridian-week-ledger/rank.svg)
-![reward](https://make.fun/badge/predicted-stocks-week-01/hioraeriska/meridian-week-ledger/reward.svg)
+[![make.fun](https://make.fun/badge/predicted-stocks-week-01.svg)](https://make.fun/c/predicted-stocks-week-01)
+[![rank](https://make.fun/badge/predicted-stocks-week-01/hioraeriska/meridian-week-ledger/rank.svg)](https://make.fun/c/predicted-stocks-week-01)
+[![reward](https://make.fun/badge/predicted-stocks-week-01/hioraeriska/meridian-week-ledger/reward.svg)](https://make.fun/c/predicted-stocks-week-01)
+
+Bounty page: https://make.fun/c/predicted-stocks-week-01
 
 ## Strategy
 
